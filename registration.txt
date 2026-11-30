@@ -1,0 +1,4 @@
+Student Name: Rahul 
+Register Number: 101 
+Event Name: College Cultural Fest 
+Registration Date: 30 November 2026 
