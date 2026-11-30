@@ -1,0 +1,6 @@
+Student Name - Register Number - Event Name 
+Rahul - 101 - College Cultural Fest 
+Priya - 102 - Technical Symposium 
+Kiran - 103 - Sports Day 
+Sneha - 104 - College Cultural Fest 
+Arjun - 105 - Technical Symposium 

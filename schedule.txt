@@ -1,0 +1,4 @@
+Event Name - Date - Time - Venue 
+College Cultural Fest - 10 December 2026 - 10 AM - Auditorium 
+Technical Symposium - 15 December 2026 - 9 AM - Seminar Hall 
+Sports Day - 20 December 2026 - 8 AM - College Ground 
